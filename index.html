@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Elite Parfum - Boutique especializada en perfumería árabe de alta gama. Descubre fragancias exclusivas para hombre y mujer, botellas completas y decants en Honduras." />
+  <meta name="keywords" content="perfumes arabes, perfumería, fragrancias, Armaf, Lattafa, Rasasi, decants, Honduras" />
+  <meta name="author" content="Elite Parfum" />
+  <meta property="og:title" content="Elite Parfum | Perfumería Árabe de Alta Gama" />
+  <meta property="og:description" content="Descubre el arte de la perfumería árabe. Botellas completas y decants exclusivos para hombre y mujer." />
+  <meta property="og:type" content="website" />
+  <title>Elite Parfum | Perfumería Árabe de Alta Gama</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" as="style" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="preload" href="style.css" as="style" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════════
+       HEADER
+  ══════════════════════════════════════════════ -->
+  <header class="site-header" id="top">
+    <div class="header-inner container">
+
+      <!-- Logo -->
+      <a href="#top" class="logo-link" aria-label="Elite Parfum – Inicio">
+        <div class="logo-container">
+          <img src="logoelite.svg" alt="Elite Parfum Logo" class="logo-img"
+               onerror="this.style.display='none'; document.getElementById('logo-text').style.display='flex';" />
+
+          <span class="logo-text-fallback" id="logo-text">
+            <span class="logo-elite">Elite</span><span class="logo-parfum">Parfum</span>
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#hombre" class="nav-link">Hombre</a>
+        <a href="#mujer" class="nav-link">Mujer</a>
+        <a href="#decants-hombre" class="nav-link">Decants H.</a>
+        <a href="#decants-mujer" class="nav-link">Decants M.</a>
+        <a href="#contacto" class="nav-link nav-link--cta">Contacto</a>
+      </nav>
+
+      <!-- Cart Button -->
+      <button class="cart-header-btn" id="cartBtn" aria-label="Ver cesta de compras">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <span class="cart-count" id="cartCount" hidden>0</span>
+      </button>
+
+      <!-- Hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" role="dialog" aria-label="Menú móvil">
+      <nav class="mobile-nav">
+        <a href="#hombre" class="mobile-nav-link">Hombre</a>
+        <a href="#mujer" class="mobile-nav-link">Mujer</a>
+        <a href="#decants-hombre" class="mobile-nav-link">Decants Hombre</a>
+        <a href="#decants-mujer" class="mobile-nav-link">Decants Mujer</a>
+        <a href="#contacto" class="mobile-nav-link mobile-nav-link--cta">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ══════════════════════════════════════════════
+       HERO
+  ══════════════════════════════════════════════ -->
+  <section class="hero" aria-label="Sección principal">
+    <div class="hero-bg-particles" id="heroBg" aria-hidden="true"></div>
+    <div class="hero-inner container">
+      <div class="hero-badge">✦ Boutique Premium ✦</div>
+      <h1 class="hero-title">
+        El Arte de la<br />
+        <em>Perfumería Árabe</em>
+      </h1>
+      <p class="hero-subtitle">
+        Fragancias de lujo cuidadosamente seleccionadas para quienes aprecian<br />
+        la distinción, la exclusividad y el misterio del oriente.
+      </p>
+      <div class="hero-actions">
+        <a href="#hombre" class="btn btn--primary">Explorar Catálogo</a>
+        <a href="https://wa.me/50432536018" target="_blank" rel="noopener noreferrer" class="btn btn--ghost">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.999 2C6.477 2 2 6.477 2 12c0 1.989.574 3.842 1.565 5.405L2.04 21.98l4.7-1.504A9.932 9.932 0 0012 22c5.523 0 10-4.477 10-10S17.522 2 11.999 2zM12 20.024a8.011 8.011 0 01-4.088-1.116l-.293-.174-3.044.974.996-3.018-.19-.31A8.02 8.02 0 013.976 12c0-4.426 3.6-8.024 8.024-8.024s8.024 3.598 8.024 8.024-3.6 8.024-8.024 8.024z"/></svg>
+          WhatsApp
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <span class="scroll-line"></span>
+      <span class="scroll-text">Scroll</span>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════
+       STICKY NAV TABS
+  ══════════════════════════════════════════════ -->
+  <div class="sticky-tabs-wrapper" id="stickyTabs">
+    <div class="container">
+      <div class="sticky-tabs" role="tablist">
+        <a href="#hombre" class="tab-btn active" data-section="hombre" role="tab">
+          <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M16 8h2a4 4 0 0 1 4 4v2H2v-2a4 4 0 0 1 4-4h2"/></svg>
+          Hombre
+        </a>
+        <a href="#mujer" class="tab-btn" data-section="mujer" role="tab">
+          <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M12 12v8m-3-3h6"/></svg>
+          Mujer
+        </a>
+        <a href="#decants-hombre" class="tab-btn" data-section="decants-hombre" role="tab">
+          <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 3h6l1 6H8L9 3zM8 9c0 0-2 2-2 6a6 6 0 0 0 12 0c0-4-2-6-2-6"/></svg>
+          Decants H.
+        </a>
+        <a href="#decants-mujer" class="tab-btn" data-section="decants-mujer" role="tab">
+          <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 3h6l1 6H8L9 3zM8 9c0 0-2 2-2 6a6 6 0 0 0 12 0c0-4-2-6-2-6"/></svg>
+          Decants M.
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════
+       SEARCH BAR
+  ══════════════════════════════════════════════ -->
+  <div class="search-wrapper container" id="searchWrapper">
+    <div class="search-box">
+      <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/>
+      </svg>
+      <input
+        type="search"
+        id="searchInput"
+        class="search-input"
+        placeholder="Buscar fragancia o marca…"
+        aria-label="Buscar fragancia o marca"
+        autocomplete="off"
+      />
+      <button class="search-clear" id="searchClear" aria-label="Limpiar búsqueda" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <p class="search-results-info" id="searchInfo" aria-live="polite"></p>
+  </div>
+
+  <!-- ══════════════════════════════════════════════
+       MAIN CATALOG
+  ══════════════════════════════════════════════ -->
+  <main class="catalog-main" id="catalog">
+
+    <!-- SECTION: Hombre -->
+    <section class="catalog-section" id="hombre" aria-labelledby="heading-hombre">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-line" aria-hidden="true"></div>
+          <div class="section-title-group">
+            <span class="section-label">Colección</span>
+            <h2 class="section-title" id="heading-hombre">Perfumes para Hombre</h2>
+            <p class="section-subtitle">Botellas completas · Alta concentración · Larga duración</p>
+          </div>
+          <div class="section-line" aria-hidden="true"></div>
+        </div>
+        <div class="products-grid" id="grid-hombre" role="list"></div>
+        <p class="no-results" id="no-results-hombre" hidden>No se encontraron resultados en esta sección.</p>
+      </div>
+    </section>
+
+    <!-- SECTION: Mujer -->
+    <section class="catalog-section" id="mujer" aria-labelledby="heading-mujer">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-line" aria-hidden="true"></div>
+          <div class="section-title-group">
+            <span class="section-label">Colección</span>
+            <h2 class="section-title" id="heading-mujer">Perfumes para Mujer</h2>
+            <p class="section-subtitle">Botellas completas · Fragancias florales & orientales</p>
+          </div>
+          <div class="section-line" aria-hidden="true"></div>
+        </div>
+        <div class="products-grid" id="grid-mujer" role="list"></div>
+        <p class="no-results" id="no-results-mujer" hidden>No se encontraron resultados en esta sección.</p>
+      </div>
+    </section>
+
+    <!-- SECTION: Decants Hombre -->
+    <section class="catalog-section" id="decants-hombre" aria-labelledby="heading-decants-hombre">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-line" aria-hidden="true"></div>
+          <div class="section-title-group">
+            <span class="section-label">Muestras & Decants</span>
+            <h2 class="section-title" id="heading-decants-hombre">Decants / Testers — Hombre</h2>
+            <p class="section-subtitle">Disponibles en 5 ml y 10 ml · Prueba antes de comprar</p>
+          </div>
+          <div class="section-line" aria-hidden="true"></div>
+        </div>
+        <div class="products-grid products-grid--decants" id="grid-decants-hombre" role="list"></div>
+        <p class="no-results" id="no-results-decants-hombre" hidden>No se encontraron resultados en esta sección.</p>
+      </div>
+    </section>
+
+    <!-- SECTION: Decants Mujer -->
+    <section class="catalog-section" id="decants-mujer" aria-labelledby="heading-decants-mujer">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-line" aria-hidden="true"></div>
+          <div class="section-title-group">
+            <span class="section-label">Muestras & Decants</span>
+            <h2 class="section-title" id="heading-decants-mujer">Decants / Testers — Mujer</h2>
+            <p class="section-subtitle">Disponibles en 5 ml y 10 ml · Prueba antes de comprar</p>
+          </div>
+          <div class="section-line" aria-hidden="true"></div>
+        </div>
+        <div class="products-grid products-grid--decants" id="grid-decants-mujer" role="list"></div>
+        <p class="no-results" id="no-results-decants-mujer" hidden>No se encontraron resultados en esta sección.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══════════════════════════════════════════════
+       NO ENCONTRASTE TU PERFUME
+  ══════════════════════════════════════════════ -->
+  <section class="not-found-section" id="no-encontraste" aria-labelledby="heading-no-encontraste">
+    <div class="container">
+      <div class="not-found-inner">
+        <div class="not-found-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M9 3h6l1 6H8L9 3zM8 9c0 0-2 2-2 6a6 6 0 0 0 12 0c0-4-2-6-2-6"/><circle cx="12" cy="15" r="1" fill="currentColor" stroke="none"/></svg>
+        </div>
+        <div class="not-found-copy">
+          <h2 class="not-found-title" id="heading-no-encontraste">¿No encontraste el perfume que buscabas?</h2>
+          <p class="not-found-text">¿No encontraste tu perfume ideal? Escríbenos por WhatsApp y con gusto te ayudaremos a encontrarlo.</p>
+          <a href="https://wa.me/50432536018" target="_blank" rel="noopener noreferrer" class="btn btn--primary not-found-btn" id="notFoundWaBtn">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.999 2C6.477 2 2 6.477 2 12c0 1.989.574 3.842 1.565 5.405L2.04 21.98l4.7-1.504A9.932 9.932 0 0012 22c5.523 0 10-4.477 10-10S17.522 2 11.999 2zM12 20.024a8.011 8.011 0 01-4.088-1.116l-.293-.174-3.044.974.996-3.018-.19-.31A8.02 8.02 0 013.976 12c0-4.426 3.6-8.024 8.024-8.024s8.024 3.598 8.024 8.024-3.6 8.024-8.024 8.024z"/></svg>
+            Escríbenos por WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════
+       FAQ — PREGUNTAS FRECUENTES
+  ══════════════════════════════════════════════ -->
+  <section class="faq-section" id="faq" aria-labelledby="heading-faq">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-line" aria-hidden="true"></div>
+        <div class="section-title-group">
+          <span class="section-label">Soporte</span>
+          <h2 class="section-title" id="heading-faq">Preguntas Frecuentes</h2>
+          <p class="section-subtitle">Todo lo que necesitas saber sobre Elite Parfum</p>
+        </div>
+        <div class="section-line" aria-hidden="true"></div>
+      </div>
+
+      <div class="faq-list" role="list">
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" aria-expanded="false" id="faq-q1" aria-controls="faq-a1">
+            <span>¿Dónde se ubican?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer" id="faq-a1" role="region" aria-labelledby="faq-q1">
+            <p>Nos ubicamos en Tegucigalda, Distrito Central, Colonia Luarque.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" aria-expanded="false" id="faq-q2" aria-controls="faq-a2">
+            <span>¿Los perfumes son originales?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer" id="faq-a2" role="region" aria-labelledby="faq-q2">
+            <p>Sí. Todos nuestros perfumes son 100&nbsp;% originales y de la más alta calidad, cuidadosamente seleccionados para garantizar su autenticidad.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" aria-expanded="false" id="faq-q3" aria-controls="faq-a3">
+            <span>¿Realizan envíos a todo Honduras?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer" id="faq-a3" role="region" aria-labelledby="faq-q3">
+            <p>Sí. Realizamos envíos a todo Honduras a partir de L&nbsp;100, dependiendo del destino.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" aria-expanded="false" id="faq-q4" aria-controls="faq-a4">
+            <span>¿Ofrecen descuentos por compras al por mayor?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer" id="faq-a4" role="region" aria-labelledby="faq-q4">
+            <p>Sí. Ofrecemos descuentos especiales en compras de 3 unidades o más. Escríbenos por WhatsApp para conocer los precios y promociones disponibles.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════
+       CONTACT SECTION
+  ══════════════════════════════════════════════ -->
+  <section class="contact-section" id="contacto" aria-labelledby="heading-contacto">
+    <div class="container">
+      <div class="contact-inner">
+        <div class="contact-copy">
+          <span class="section-label">Atención Personalizada</span>
+          <h2 class="section-title" id="heading-contacto">Estamos para Servirte</h2>
+          <p class="contact-text">
+            Escríbenos directamente y te asesoraremos sobre la fragancia perfecta para ti.
+            Respondemos todos los días, con gusto te ayudamos.
+          </p>
+          <div class="contact-links">
+            <a href="https://wa.me/50432536018" target="_blank" rel="noopener noreferrer" class="contact-link" aria-label="WhatsApp Elite Parfum">
+              <span class="contact-icon-wrap">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.999 2C6.477 2 2 6.477 2 12c0 1.989.574 3.842 1.565 5.405L2.04 21.98l4.7-1.504A9.932 9.932 0 0012 22c5.523 0 10-4.477 10-10S17.522 2 11.999 2zM12 20.024a8.011 8.011 0 01-4.088-1.116l-.293-.174-3.044.974.996-3.018-.19-.31A8.02 8.02 0 013.976 12c0-4.426 3.6-8.024 8.024-8.024s8.024 3.598 8.024 8.024-3.6 8.024-8.024 8.024z"/></svg>
+              </span>
+              <span class="contact-link-text">
+                <strong>WhatsApp</strong>
+                <span>+504 3253 6018</span>
+              </span>
+            </a>
+            <a href="mailto:eliteparfumhn@gmail.com" class="contact-link" aria-label="Correo Elite Parfum">
+              <span class="contact-icon-wrap">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="2,4 12,13 22,4"/></svg>
+              </span>
+              <span class="contact-link-text">
+                <strong>Email</strong>
+                <span>eliteparfumhn@gmail.com</span>
+              </span>
+            </a>
+          </div>
+        </div>
+        <div class="social-grid" aria-label="Redes sociales">
+          <a href="https://www.instagram.com/eliteparfumoficialhn/" target="_blank" rel="noopener noreferrer" class="social-card" aria-label="Instagram Elite Parfum">
+            <span class="social-icon-wrap">
+              <!-- Instagram SVG -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+              </svg>
+            </span>
+            <span class="social-name">Instagram</span>
+            <span class="social-handle">@eliteparfumoficialhn</span>
+          </a>
+          <a href="https://www.tiktok.com/@eliteparfum_hn" target="_blank" rel="noopener noreferrer" class="social-card" aria-label="TikTok Elite Parfum">
+            <span class="social-icon-wrap">
+              <!-- TikTok SVG -->
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V9.04a8.27 8.27 0 004.84 1.55V7.15a4.84 4.84 0 01-1.07-.46z"/>
+              </svg>
+            </span>
+            <span class="social-name">TikTok</span>
+            <span class="social-handle">@eliteparfum_hn</span>
+          </a>
+          <a href="https://www.facebook.com/share/194nEdTNk1/" target="_blank" rel="noopener noreferrer" class="social-card" aria-label="Facebook Elite Parfum">
+            <span class="social-icon-wrap">
+              <!-- Facebook SVG -->
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+              </svg>
+            </span>
+            <span class="social-name">Facebook</span>
+            <span class="social-handle">Elite Parfum</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════════ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="footer-logo">
+            <span class="logo-elite">Elite</span><span class="logo-parfum">Parfum</span>
+          </span>
+          <p class="footer-tagline">El arte del olfato. La ciencia del lujo.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Navegación del pie de página">
+          <a href="#hombre">Hombre</a>
+          <a href="#mujer">Mujer</a>
+          <a href="#decants-hombre">Decants H.</a>
+          <a href="#decants-mujer">Decants M.</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/eliteparfumoficialhn/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="footer-social-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="https://www.tiktok.com/@eliteparfum_hn" target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="footer-social-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V9.04a8.27 8.27 0 004.84 1.55V7.15a4.84 4.84 0 01-1.07-.46z"/></svg>
+          </a>
+          <a href="https://www.facebook.com/share/194nEdTNk1/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="footer-social-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="https://wa.me/50432536018" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="footer-social-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.999 2C6.477 2 2 6.477 2 12c0 1.989.574 3.842 1.565 5.405L2.04 21.98l4.7-1.504A9.932 9.932 0 0012 22c5.523 0 10-4.477 10-10S17.522 2 11.999 2zM12 20.024a8.011 8.011 0 01-4.088-1.116l-.293-.174-3.044.974.996-3.018-.19-.31A8.02 8.02 0 013.976 12c0-4.426 3.6-8.024 8.024-8.024s8.024 3.598 8.024 8.024-3.6 8.024-8.024 8.024z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear"></span> Elite Parfum Honduras. Todos los derechos reservados.</p>
+        <p class="footer-disclaimer">Las imágenes son solo ilustrativas. Los precios están en Lempiras (L).</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ══════════════════════════════════════════════
+       IMAGE LIGHTBOX / MODAL
+  ══════════════════════════════════════════════ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Vista ampliada de imagen" hidden>
+    <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar">&times;</button>
+    <button class="lightbox-prev" id="lightboxPrev" aria-label="Anterior">&#10094;</button>
+    <div class="lightbox-img-wrap">
+      <img id="lightboxImg" src="" alt="" class="lightbox-img" />
+    </div>
+    <button class="lightbox-next" id="lightboxNext" aria-label="Siguiente">&#10095;</button>
+    <div class="lightbox-counter" id="lightboxCounter"></div>
+  </div>
+  <div class="lightbox-overlay" id="lightboxOverlay" hidden></div>
+
+  <!-- ══════════════════════════════════════════════
+       CART OVERLAY
+  ══════════════════════════════════════════════ -->
+  <div class="cart-overlay" id="cartOverlay" aria-hidden="true"></div>
+
+  <!-- ══════════════════════════════════════════════
+       CART DRAWER
+  ══════════════════════════════════════════════ -->
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-label="Cesta de compras">
+    <div class="cart-drawer-header">
+      <h2 class="cart-drawer-title">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        Cesta de Compras
+      </h2>
+      <button class="cart-close-btn" id="cartClose" aria-label="Cerrar cesta">&times;</button>
+    </div>
+
+    <div class="cart-body">
+      <p class="cart-empty" id="cartEmpty">Tu cesta está vacía. ¡Agrega fragancias para comenzar!</p>
+      <div class="cart-items-list" id="cartItemsList"></div>
+    </div>
+
+    <div class="cart-drawer-footer" id="cartFooter" hidden>
+      <div class="cart-subtotal-row">
+        <span class="cart-subtotal-label">Subtotal</span>
+        <span class="cart-subtotal-value" id="cartSubtotal">L 0.00</span>
+      </div>
+      <button class="btn btn--primary cart-checkout-btn" id="cartCheckoutBtn" onclick="checkoutCart()">
+        <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.999 2C6.477 2 2 6.477 2 12c0 1.989.574 3.842 1.565 5.405L2.04 21.98l4.7-1.504A9.932 9.932 0 0012 22c5.523 0 10-4.477 10-10S17.522 2 11.999 2zM12 20.024a8.011 8.011 0 01-4.088-1.116l-.293-.174-3.044.974.996-3.018-.19-.31A8.02 8.02 0 013.976 12c0-4.426 3.6-8.024 8.024-8.024s8.024 3.598 8.024 8.024-3.6 8.024-8.024 8.024z"/></svg>
+        Pedir por WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <!-- Cart Toast Notification -->
+  <div class="cart-toast" id="cartToast" role="alert" aria-live="polite"></div>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Volver arriba" title="Volver arriba">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"/>
+    </svg>
+  </button>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
